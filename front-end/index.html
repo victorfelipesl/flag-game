@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Jogo das Bandeiras</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <!-- seletor de idioma -->
+    <div class="language-selector">
+      <select v-model="language">
+        <option value="pt">Português</option>
+        <option value="en">English</option>
+      </select>
+    </div>
+
+    <h1>{{ texts.title }}</h1>
+
+    <div v-if="!finished && currentCountry">
+      <img :src="currentCountry.flags.svg" :alt="currentCountry.name.common" />
+      <div>
+        <input
+          v-model="guess"
+          :placeholder="texts.placeholder"
+          :class="{ wrong: isWrong }"
+        />
+      </div>
+      <button @click="skipCountry">{{ texts.skip }}</button>
+    </div>
+
+    <div v-else>
+      <h2>{{ texts.finished }}</h2>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/vue@3/dist/vue.global.prod.js"></script>
+  <script src="../back-end/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+body {
+  background-color: #222;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 50px;
+}
+
+img {
+  width: 500px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+input {
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: 2px solid #555;
+  outline: none;
+}
+
+input.wrong {
+  border-color: red;
+}
+
+button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  border: none;
+  background-color: #444;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background-color: #666;
+}
+
+/* seletor de idioma estilizado igual ao botão Pular */
+.language-selector {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+}
+
+.language-selector select {
+  background-color: #444;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.language-selector select:hover {
+  background-color: #666;
+}
